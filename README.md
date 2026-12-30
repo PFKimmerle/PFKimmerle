@@ -1,6 +1,6 @@
 # Hey, I'm Trisha
 
-AI Application Engineer and USAF veteran based in Seattle. I build things and write about it at [Syntax + Glitter](https://pfkimmerle.substack.com).
+Independent Developer & Creative Technologist and USAF veteran based in Austin, TX. I build things and write about it at [Syntax + Glitter](https://pfkimmerle.substack.com).
 
 ## Projects
 - [Alfred](https://github.com/PFKimmerle/Alfred) - Local AI assistant powered by Ollama with voice, RAG, and web search
